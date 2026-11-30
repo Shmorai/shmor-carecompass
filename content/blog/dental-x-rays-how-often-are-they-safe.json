@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "slug": "blog/dental-x-rays-how-often-are-they-safe",
+  "type": "post",
+  "title": "Dental X-Rays: How Often and Are They Safe?",
+  "description": "How often do you need dental X-rays? What the ADA says about frequency, radiation dose and shielding, plus questions to ask your dentist and insurer.",
+  "eyebrow": "Dental care · US",
+  "h1": "Dental X-rays: how often you need them, and are they safe?",
+  "intro": "Few dental visits spark as many questions as the X-ray request. Do you really need them every year? Is the radiation a worry? The American Dental Association (ADA) says there is no fixed schedule, and in 2024 and again in 2026 it updated its guidance. Here is what that means at your next check-up.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1606811971618-4486d14f3f99",
+    "alt": "Dental check-up with a mouth mirror and probe",
+    "credit": "Caroline LM",
+    "creditUrl": "https://unsplash.com/@carocaro1987"
+  },
+  "sections": [
+    {
+      "h2": "How often do you need dental X-rays?",
+      "html": "<p>The ADA's consumer site MouthHealthy says there is no one-size-fits-all interval. How often depends on your current oral health, your age, your risk of disease and any signs or symptoms. Children and teens may need X-rays more often than adults because their teeth and jaws are still developing. After a 2024 ADA expert panel, the guidance is that X-rays should be taken only when the dentist expects them to give necessary diagnostic information, so you may not need them at every visit.</p>"
+    },
+    {
+      "h2": "Why dentists take them",
+      "html": "<p>X-rays show what an exam cannot see: new cavities between teeth, bone loss, infection at a root, or teeth that have not come through. New patients are often X-rayed to set a baseline, and a new dentist may ask your previous practice for copies of existing images, which can save you a repeat. If you are weighing treatment such as <a href=\"/dental-implants/\">dental implants</a>, imaging is normally part of the plan.</p>"
+    },
+    {
+      "h2": "Are dental X-rays safe?",
+      "html": "<p>The ADA describes the doses as very low, so the risk of harm is very small, and notes doses are much lower than in the past thanks to better technology. It recommends using X-rays in moderation rather than avoiding them altogether, because missing a problem also has costs. The FDA's guidance on selecting patients for dental radiographs makes a similar point: each patient's risk status can change over time, so the decision should be reviewed periodically.</p>"
+    },
+    {
+      "h2": "Do I still need a lead apron?",
+      "html": "<p>Not according to the ADA. Following the 2024 panel, it says abdominal and thyroid shielding is no longer needed for patients of any age or health status, including during pregnancy, because the aprons and collars can block the main beam and lead to retakes. Some practices still use shielding because of local regulations, so do not be surprised if yours does. If you are pregnant, tell your dentist and ask about timing; it is your call and your dentist's.</p>"
+    },
+    {
+      "h2": "Questions to ask before you say yes",
+      "html": "<ul><li>What are you hoping to see, and how will it change my treatment?</li><li>Do you already have recent images, or can you request mine from my last dentist?</li><li>Which type of X-ray is it, and how often would you suggest for me?</li><li>Will my insurance pay, and is there a frequency limit?</li></ul><p>Many dental plans pay for routine X-rays but limit how often, and they count towards your annual maximum. Our guides to <a href=\"/blog/how-dental-insurance-works/\">how dental insurance works</a> and <a href=\"/blog/dental-insurance-annual-maximums-waiting-periods/\">annual maximums and waiting periods</a> explain the limits. If cost is the issue, see <a href=\"/blog/free-and-low-cost-dental-care/\">free and low-cost dental care</a>, and use our <a href=\"/free-consultations/\">free consultations</a> guide to ask about imaging before you commit.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How often should I get dental X-rays?",
+      "a": "There is no fixed schedule. The ADA says it depends on your oral health, age, disease risk and symptoms, and that X-rays should be used only when they will give necessary diagnostic information."
+    },
+    {
+      "q": "Are dental X-rays safe for children and pregnant women?",
+      "a": "The ADA describes the doses as very low and says shielding is no longer needed for patients of all ages and health statuses, including pregnancy. Tell your dentist if you are pregnant and discuss timing."
+    },
+    {
+      "q": "Can I get a copy of my X-rays to take to a new dentist?",
+      "a": "Yes, you can usually ask your previous dentist to send copies, which may avoid a repeat X-ray. Practices may have their own request process, so ask the front desk."
+    },
+    {
+      "q": "Does dental insurance cover X-rays?",
+      "a": "Many plans cover routine X-rays but limit how often they are covered. Check your plan's schedule of benefits."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADA MouthHealthy: X-rays",
+      "url": "https://www.mouthhealthy.org/all-topics-a-z/x-rays"
+    },
+    {
+      "title": "ADA: X-rays and radiographs oral health topic",
+      "url": "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs"
+    },
+    {
+      "title": "FDA: Medical X-rays",
+      "url": "https://www.fda.gov/radiationemittingproducts/radiationemittingproductsandprocedures/medicalimaging/medicalx-rays/ucm116504.htm"
+    }
+  ],
+  "related": [
+    "dentists",
+    "blog/free-and-low-cost-dental-care"
+  ],
+  "keywords": [
+    "dental x-rays how often",
+    "are dental x-rays safe",
+    "dental x-ray radiation",
+    "do i need dental x-rays every year",
+    "dental x-rays pregnancy",
+    "does dental insurance cover x-rays",
+    "lead apron dental x-ray",
+    "bitewing x-rays"
+  ],
+  "cardText": "What the ADA says about how often you need X-rays, radiation dose and lead aprons."
+}
