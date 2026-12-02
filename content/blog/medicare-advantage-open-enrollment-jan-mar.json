@@ -1,0 +1,86 @@
+{
+  "title": "Medicare Advantage Open Enrollment: Jan 1 to Mar 31",
+  "description": "Missed the Dec 7 deadline? Learn how the Medicare Advantage Open Enrollment Period works, who can use it, what you can change and what you can't.",
+  "eyebrow": "Medicare · Enrollment",
+  "h1": "Medicare Advantage Open Enrollment Period: your January to March second chance",
+  "intro": "The main Medicare Open Enrollment ends on December 7, but if you are already in a Medicare Advantage plan there is a second window early next year. It is narrower than many people expect. Here is how it works, according to Medicare.gov's plan guide, and what to check before you use it. This is general information, not personal advice.",
+  "cardText": "If you have a Medicare Advantage plan you get one change between Jan 1 and Mar 31. Here is who qualifies and what's allowed.",
+  "keywords": [
+    "medicare advantage open enrollment period",
+    "medicare advantage open enrollment 2027",
+    "medicare open enrollment january to march",
+    "switch medicare advantage plan after december 7",
+    "leave medicare advantage return to original medicare",
+    "ma oep",
+    "medicare advantage change plan",
+    "medicare enrollment deadlines 2027"
+  ],
+  "sections": [
+    {
+      "h2": "What the Medicare Advantage Open Enrollment Period is",
+      "html": "<p>Medicare's guide to Medicare Advantage plans says that between <strong>January 1 and March 31</strong> each year, if you already have a Medicare Advantage Plan (with or without drug coverage), you can switch to another Medicare Advantage Plan, with or without drug coverage, or drop your plan and return to Original Medicare. If you return to Original Medicare you can also join a separate Medicare drug plan.</p><p>This is different from the main Open Enrollment, which runs <strong>October 15 to December 7</strong> and lets anyone with Medicare join, switch or drop a Medicare Advantage Plan, with coverage starting January 1. As of December 2026 that window is about to close; our <a href=\"/blog/medicare-open-enrollment-2027/\">Medicare Open Enrollment 2027 guide</a> covers it.</p>"
+    },
+    {
+      "h2": "You only get one change",
+      "html": "<p>Medicare is clear on the limits: you can only make <strong>one change</strong> during the Medicare Advantage Open Enrollment Period, and the change takes effect on the first of the month after the plan receives your request. If you switch to the wrong plan you cannot simply switch again in the same window. Take time to compare before you act.</p><p>If you are returning to Original Medicare and joining a separate drug plan, you do not need to contact your Medicare Advantage Plan to disenroll. Medicare says the disenrollment happens automatically when you join the drug plan.</p>"
+    },
+    {
+      "h2": "What you can't do in this window",
+      "html": "<p>The period is only for people who already have a Medicare Advantage Plan. Medicare says that if you have Original Medicare you cannot, during this period, switch to a Medicare Advantage Plan, join a Medicare drug plan or switch from one drug plan to another. People on Original Medicare who want to change need the fall Open Enrollment or another qualifying enrollment period.</p>"
+    },
+    {
+      "h2": "Questions to ask before you switch",
+      "html": "<ul><li><strong>Are my doctors and dentists in the new plan's network?</strong> Check the plan's own directory, and see how <a href=\"/blog/in-network-vs-out-of-network-dentist/\">in-network and out-of-network</a> costs differ.</li><li><strong>Is dental covered?</strong> Original Medicare does not cover most routine dental care, as explained in <a href=\"/blog/does-medicare-cover-dental/\">does Medicare cover dental?</a>. Some Medicare Advantage plans include dental benefits; read the plan's Evidence of Coverage for limits and waiting periods.</li><li><strong>Are my prescriptions on the drug list?</strong> Check the formulary and tiers.</li><li><strong>What are the total costs?</strong> Compare premiums, deductibles and the maximum out-of-pocket limit, not just the monthly premium.</li><li><strong>If I return to Original Medicare, can I get Medigap?</strong> Rules and timing vary, so look at Medicare.gov's Medigap guidance first.</li></ul>"
+    },
+    {
+      "h2": "Where to get free help",
+      "html": "<p>Medicare.gov's plan finder lets you compare plans in your area, and you can call 1-800-MEDICARE. Your State Health Insurance Assistance Program (SHIP) offers free, unbiased counselling. We are a guide, not a plan seller or adviser, and we cannot tell you which plan suits you. Our <a href=\"/insurance/\">insurance guides</a> explain the wider landscape.</p>"
+    },
+    {
+      "h2": "A worked example of the timing",
+      "html": "<p>Suppose you are in a Medicare Advantage Plan and, in January, find your doctor has left its network. During the January to March window you can move to a different Medicare Advantage Plan or go back to Original Medicare. If you ask in February and the plan receives your request that month, Medicare says the change takes effect on March 1. Remember that you only get one change, so confirm the new plan covers your doctors, drugs and any dental or vision benefits before you act.</p><p>If you miss the window, other special enrollment periods may apply in some situations, such as moving outside your plan's service area. Check Medicare.gov for the current rules for your circumstances, or ask your SHIP counsellor.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When is the Medicare Advantage Open Enrollment Period?",
+      "a": "January 1 to March 31 each year, for people already in a Medicare Advantage Plan."
+    },
+    {
+      "q": "Can I switch from Original Medicare to Medicare Advantage in January?",
+      "a": "Not during this period. Medicare says people with Original Medicare cannot switch to a Medicare Advantage Plan during the Medicare Advantage Open Enrollment Period."
+    },
+    {
+      "q": "How many times can I change plans?",
+      "a": "Once. Medicare says you can only make one change in the period, effective the first of the month after the plan receives your request."
+    },
+    {
+      "q": "Do I need to cancel my old plan?",
+      "a": "If you join another Medicare Advantage Plan, the switch replaces your old plan. If you return to Original Medicare and join a drug plan, disenrollment happens automatically when you join the drug plan."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Medicare.gov: Understanding Medicare Advantage Plans (enrollment periods)",
+      "url": "https://www.medicare.gov/publications/12026-understanding-medicare-advantage-plans.pdf"
+    },
+    {
+      "title": "Medicare.gov: Open Enrollment",
+      "url": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+    }
+  ],
+  "related": [
+    "blog/medicare-open-enrollment-2027",
+    "insurance"
+  ],
+  "date": "2026-12-02",
+  "updated": "2026-12-02",
+  "slug": "blog/medicare-advantage-open-enrollment-jan-mar",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1576091160550-2173dba999ef",
+    "alt": "Clinician using a laptop with a stethoscope on the desk",
+    "credit": "National Cancer Institute",
+    "creditUrl": "https://unsplash.com/@nci"
+  }
+}
