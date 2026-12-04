@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-15",
+  "updated": "2026-12-04",
   "slug": "botox-fillers",
   "title": "Botox, Fillers & Med Spas: Safety and Free Assessments",
   "description": "Botox and dermal fillers explained: who can inject in the US, how to choose a safe med spa, risks to know, and what a free aesthetic assessment includes.",
@@ -22,6 +22,10 @@
       "html": "<ul><li>Rules on who may inject, and the level of physician supervision, vary by state.</li><li>Ask who the supervising physician is and who will perform your treatment.</li><li>Ask to see the product packaging: the FDA has warned about counterfeit and unapproved botulinum toxin.</li><li>Ask how complications such as vascular occlusion from fillers are handled.</li></ul><p>More in <a href=\"/blog/med-spa-safety/\">our med spa safety guide</a>.</p>"
     },
     {
+      "h2": "Counterfeit and unapproved botulinum toxin: what to know",
+      "html": "<p>The US Food and Drug Administration (FDA) says there are several FDA-approved botulinum toxin products, including Botox, and that they are available only with a prescription from a licensed health care professional. In November 2025 the FDA sent warning letters to 18 website owners it said were illegally marketing unapproved and misbranded botulinum toxin. The agency warns that products from unauthorised sources may be unapproved, counterfeit, contaminated, or improperly stored, and that they have been linked to adverse events, including botulism symptoms.</p><ul><li>Never buy injectables online or from an unlicensed seller, and avoid treatment from anyone who cannot show they are licensed.</li><li>Ask the provider which product they use and whether it is FDA-approved, and ask to see the packaging.</li><li>Seek urgent medical care if you develop symptoms such as trouble swallowing or breathing after an injection.</li><li>You can report a suspected counterfeit product to the FDA through its website.</li></ul><p>Our <a href=\"/blog/med-spa-safety/\">med spa safety guide</a> has a longer checklist for choosing a provider.</p>"
+    },
+    {
       "h2": "Free assessments and pricing",
       "html": "<p>Many med spas offer a free assessment and treatment plan. Pricing can be per unit (toxins) or per syringe (fillers), so ask for a total estimate. Cosmetic injectables are not covered by insurance; Botox for medical uses such as chronic migraine may be.</p>"
     }
@@ -30,6 +34,14 @@
     {
       "q": "Is Botox safe?",
       "a": "FDA-approved botulinum toxin products given by trained, licensed professionals have a well-established safety record for approved uses. Risks increase with unlicensed injectors or counterfeit products."
+    },
+    {
+      "q": "Do I need a prescription for Botox?",
+      "a": "Yes. The FDA says approved botulinum toxin products such as Botox are available only with a prescription from a licensed health care professional, so be wary of anyone offering them without a consultation."
+    },
+    {
+      "q": "Is cheap Botox online safe?",
+      "a": "No. The FDA warns that products from unauthorised sources may be unapproved, counterfeit or contaminated. Buy and receive treatment only through a licensed provider."
     }
   ],
   "related": [
@@ -49,5 +61,11 @@
     "free botox consultation",
     "anti wrinkle injections"
   ],
-  "cardText": "Botox vs fillers, choosing a safe med spa and free assessments."
+  "cardText": "Botox vs fillers, choosing a safe med spa and free assessments.",
+  "sources": [
+    {
+      "title": "FDA: FDA warns companies over illegal marketing of Botox and related products (Nov 2025)",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-warns-companies-over-illegal-marketing-botox-and-related-products"
+    }
+  ]
 }

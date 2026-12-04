@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "slug": "blog/two-dental-plans-coordination-of-benefits",
+  "type": "post",
+  "title": "Two Dental Plans? Coordination of Benefits Explained",
+  "description": "Have two dental insurance plans? How coordination of benefits works: primary vs secondary, the birthday rule, standard vs non-duplication and how to claim.",
+  "eyebrow": "Dental insurance",
+  "h1": "Two dental plans: how coordination of benefits decides who pays first",
+  "intro": "Covered by your own plan and a spouse's or parent's too? Having two dental plans can reduce what you pay, but not in the way many people expect. Coordination of benefits (COB) sets which plan pays first and how much the second one adds. Here is how it works, with the questions to ask before treatment. This is general information, not insurance advice: your plan documents decide your actual cover.",
+  "cardText": "Covered by two dental plans? How COB works: primary vs secondary, the birthday rule and what to ask before treatment.",
+  "keywords": [
+    "two dental insurance plans",
+    "dual dental insurance",
+    "dental coordination of benefits",
+    "primary vs secondary dental insurance",
+    "birthday rule dental insurance",
+    "dental non-duplication of benefits",
+    "can you have two dental plans",
+    "secondary dental insurance claim",
+    "dependent dental coverage two parents",
+    "dental cob"
+  ],
+  "sections": [
+    {
+      "h2": "What is coordination of benefits?",
+      "html": "<p>Coordination of benefits applies when a patient has more than one dental plan. The American Dental Association (ADA) explains that its aim is to eliminate over-billing or duplication of benefits. Plans decide an order: the <strong>primary plan</strong> processes the claim first, and the <strong>secondary plan</strong> then looks at what is left. State laws and regulations often require plans to coordinate in this way.</p><p>Having two plans does not double your cover. The California Dental Association gives a simple example: two plans that each cover two cleanings a year do not give you four cleanings. Coordination only affects how the plans reimburse the cost of what you actually have done.</p>"
+    },
+    {
+      "h2": "Which dental plan is primary?",
+      "html": "<p>The ADA says that the plan where you are the employee or main policyholder is normally primary, and a plan where you are a dependent is secondary. For children covered by both parents, the usual rule is the <strong>birthday rule</strong>: the plan of the parent whose birthday falls earlier in the calendar year is primary (only the month and day count, not the year of birth).</p><ul><li><strong>Divorced or separated parents:</strong> a court decree takes precedence over the birthday rule, according to the ADA.</li><li><strong>Different rules can apply:</strong> insurer rules and state law can override the usual order, and the CDA notes that fully insured plans generally follow state COB law while self-funded and federal plans may use different rules.</li><li><strong>More than two plans:</strong> patients can have more than two policies, and each is processed in turn.</li></ul><p>If the plans disagree on which is primary, ask each plan to confirm its own COB rules before the claim is submitted.</p>"
+    },
+    {
+      "h2": "Standard vs non-duplication: how much does the second plan pay?",
+      "html": "<p>This is the part that surprises people. The CDA describes two common methods:</p><ul><li><strong>Standard COB:</strong> the secondary plan can pay up to 100% of the covered service, filling in what the primary left unpaid. If the primary pays 80%, the secondary may cover the remaining 20%.</li><li><strong>Non-duplication of benefits:</strong> the secondary pays nothing if the primary has already paid the same as, or more than, the secondary would have allowed. If both plans cover a service at 80%, the secondary makes no payment.</li></ul><p>Ask the secondary plan which method it uses <em>before</em> you rely on it. The answer is often in the certificate of coverage rather than the marketing pages. Each plan still applies its own deductible, waiting periods and annual maximum; for how those work see our guide to <a href=\\\"/blog/dental-insurance-annual-maximums-waiting-periods/\\\">dental insurance maximums and waiting periods</a>.</p>"
+    },
+    {
+      "h2": "How the claim process works",
+      "html": "<p>The secondary plan usually will not pay until the primary has paid or denied the claim. It often needs the primary plan's payment record, called an explanation of benefits (EOB). In practice the dentist's office submits the claim to the primary plan first, then sends the claim and the EOB to the secondary plan. If a third plan applies, the same step repeats.</p><p>The CDA advises that dental offices bill the practice's full fee, not a negotiated fee, so the plans can work out their shares. Your out-of-pocket cost is what is left after both plans pay, which depends on your network status as well as your plans: see <a href=\\\"/blog/in-network-vs-out-of-network-dentist/\\\">in-network vs out-of-network dentists</a>. If a plan overpays, the office should contact the plan before issuing any credit, because it may not belong to you.</p>"
+    },
+    {
+      "h2": "Questions to ask before treatment",
+      "html": "<ul><li>Which plan is primary for me (and for each child), and why?</li><li>Does the secondary plan use standard COB or non-duplication?</li><li>Has either plan used up its annual maximum, or is a waiting period still running?</li><li>Is my dentist in network with both plans?</li><li>Can the office send a pre-treatment estimate to both plans?</li></ul><p>The ADA recommends checking with your employer's human resources department to learn the level of benefit you are entitled to before treatment. If you are weighing up whether a second plan is worth its premium, compare it with alternatives such as a <a href=\\\"/blog/dental-savings-plans-vs-insurance/\\\">dental savings plan</a>, and see our <a href=\\\"/insurance/\\\">insurance hub</a> for every plan type explained.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I have two dental insurance plans?",
+      "a": "Yes. Many people are covered by their own plan and a spouse's or parent's. The plans then coordinate benefits, so one pays first and the other may pay part of what remains."
+    },
+    {
+      "q": "Does a second dental plan pay 100%?",
+      "a": "Not necessarily. With standard COB the secondary can pay up to the full cost of a covered service, but with non-duplication it pays nothing if the primary paid as much as it would have. Each plan's limits and maximums still apply."
+    },
+    {
+      "q": "How does the birthday rule work for children?",
+      "a": "If a child is covered by both parents' plans, the plan of the parent whose birthday falls earlier in the calendar year is usually primary. Court orders for divorced parents, state law and plan rules can change this."
+    },
+    {
+      "q": "Do I need to tell my dentist about both plans?",
+      "a": "Yes. Give the office both plans' details so it can bill the primary plan first and send the explanation of benefits to the secondary."
+    }
+  ],
+  "sources": [
+    {
+      "title": "American Dental Association: Coordination of Benefits",
+      "url": "https://www.ada.org/resources/practice/dental-insurance/dental-plans-coordination-of-benefits"
+    },
+    {
+      "title": "California Dental Association: Questions about coordination of benefits? (2019)",
+      "url": "https://www.cda.org/newsroom/dental-benefits/questions-about-coordination-of-benefits-cda-practice-support-has-answers/"
+    }
+  ],
+  "related": [
+    "insurance",
+    "blog/how-dental-insurance-works"
+  ],
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Dental_Office_in_Barrow.jpg/1920px-Dental_Office_in_Barrow.jpg",
+    "alt": "Inside a dental office",
+    "credit": "Andrei from New York City/Juneau, U.S.A. / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dental_Office_in_Barrow.jpg"
+  }
+}
