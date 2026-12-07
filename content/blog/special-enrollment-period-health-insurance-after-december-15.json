@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-07",
+  "updated": "2026-12-07",
+  "slug": "blog/special-enrollment-period-health-insurance-after-december-15",
+  "type": "post",
+  "title": "Missed Dec 15? Health Insurance Special Enrollment Guide",
+  "description": "Missed the December 15 health insurance deadline? How the Jan 15 window and the 60-day special enrollment period work, plus the life events that qualify.",
+  "eyebrow": "News · Health insurance",
+  "h1": "Missed the December 15 deadline? How special enrollment and the January 15 window work",
+  "intro": "If you buy your own health insurance through the Marketplace, December 15 is the date to enroll for coverage that starts on January 1. Miss it and you still have options, but the start date changes and, after January 15, you generally need a qualifying life event. Here is how the dates work, which events qualify and what to have ready. This is general information, not insurance advice.",
+  "cardText": "December 15 for January 1 coverage, January 15 to enroll, and the life events that open a 60-day special enrollment period.",
+  "keywords": [
+    "special enrollment period",
+    "health insurance deadline december 15",
+    "healthcare.gov open enrollment ends",
+    "qualifying life event health insurance",
+    "lost job health insurance",
+    "60 day special enrollment period",
+    "aca enrollment january 15 2027",
+    "marketplace coverage start date",
+    "how to get health insurance after open enrollment",
+    "medicaid enroll anytime"
+  ],
+  "sections": [
+    {
+      "h2": "The dates to know (as of December 2026)",
+      "html": "<p>HealthCare.gov lists these dates for 2027 coverage:</p><ul><li><strong>November 1:</strong> Open Enrollment begins.</li><li><strong>December 15:</strong> enroll or change plans by this date for coverage that starts <strong>January 1</strong>.</li><li><strong>January 15:</strong> Open Enrollment ends. If you enroll or change plans from December 16 through January 15, coverage starts <strong>February 1</strong>, once you pay your first premium.</li></ul><p>State-based marketplaces can set their own dates, so if you live in a state that runs its own exchange, check its website. Our <a href=\"/blog/aca-open-enrollment-2027/\">open enrollment guide</a> and <a href=\"/blog/aca-subsidies-2027/\">subsidies explainer</a> cover costs and how to compare plans.</p>"
+    },
+    {
+      "h2": "What a special enrollment period is",
+      "html": "<p>Outside Open Enrollment you can only sign up for or change a Marketplace plan if a qualifying life event gives you a Special Enrollment Period (SEP). For many events HealthCare.gov says you may qualify if the event happened in the past 60 days, and for loss of coverage you can also qualify if you expect to lose it within the next 60 days. Missing Open Enrollment, or simply deciding you want a different plan, is not on its own a qualifying event.</p>"
+    },
+    {
+      "h2": "Life events that can qualify",
+      "html": "<p>HealthCare.gov groups the main events like this:</p><ul><li><strong>Household changes:</strong> marriage, birth, adoption or foster placement, divorce or legal separation (with loss of coverage), or the death of a plan member.</li><li><strong>Moving:</strong> to a new ZIP code or county, or to the US from abroad. Moving only for medical treatment or a vacation does not count.</li><li><strong>Losing coverage:</strong> job-based or COBRA coverage, an individual plan, Medicaid or CHIP, Medicare Part A, or coverage through a family member.</li><li><strong>Other:</strong> certain changes such as US citizenship, leaving incarceration, or an unexpected disaster. A drop in household income that makes you eligible for Marketplace savings can also qualify.</li></ul><p>You may be asked to upload documents that confirm the event, and HealthCare.gov warns that without acceptable proof of lost coverage you will not qualify. Gather letters, termination notices and dates early.</p>"
+    },
+    {
+      "h2": "When coverage starts",
+      "html": "<p>It depends on the event. For marriage, you choose a plan by the last day of the month and coverage starts the first day of the next month. For a birth, adoption or foster placement, coverage can start on the day of the event even if you enroll up to 60 days afterwards. Always confirm the exact start date on your plan confirmation and pay the first premium on time, or the plan will not begin.</p>"
+    },
+    {
+      "h2": "Medicaid and CHIP: no deadline",
+      "html": "<p>HealthCare.gov says you can apply for Medicaid or the Children's Health Insurance Program (CHIP) at any time of year if you qualify; eligibility depends on your state and household income. If you are unsure, it costs nothing to apply through the Marketplace or your state agency.</p>"
+    },
+    {
+      "h2": "Planning for dental and cosmetic care",
+      "html": "<p>A gap in cover can delay treatment, so check which plan will pay for what you need before you book. Use our <a href=\"/insurance/\">insurance guide</a> to understand plan types, and see our <a href=\"/blog/free-consultation-questions/\">free consultation checklist</a> for questions to ask a practice about the plans it accepts. Always confirm your plan details with the insurer.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the deadline to enroll for coverage that starts January 1?",
+      "a": "On HealthCare.gov it is December 15. Open Enrollment runs until January 15, but plans chosen from December 16 start February 1."
+    },
+    {
+      "q": "Can I sign up after January 15?",
+      "a": "Generally only with a qualifying life event that gives you a Special Enrollment Period, such as losing other coverage, moving, marriage or a birth. Medicaid and CHIP can be applied for at any time."
+    },
+    {
+      "q": "How long do I have to enroll after a qualifying event?",
+      "a": "For many events, HealthCare.gov says you may qualify if the event happened in the past 60 days. For loss of coverage you can also qualify if you expect to lose it within 60 days."
+    },
+    {
+      "q": "Do I need proof of a life event?",
+      "a": "You may have to submit documents, such as proof of lost coverage. Without acceptable documents you will not qualify for a Special Enrollment Period."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HealthCare.gov: Dates and deadlines",
+      "url": "https://www.healthcare.gov/quick-guide/dates-and-deadlines/"
+    },
+    {
+      "title": "HealthCare.gov: Special Enrollment Period",
+      "url": "https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/"
+    }
+  ],
+  "related": [
+    "blog/aca-open-enrollment-2027",
+    "blog/aca-subsidies-2027",
+    "insurance",
+    "blog/free-consultation-questions"
+  ],
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/A_dental_chair_in_a_dentist_clinic_in_North_Carolina%2C_United_States.jpg/1920px-A_dental_chair_in_a_dentist_clinic_in_North_Carolina%2C_United_States.jpg",
+    "alt": "An empty dental chair and equipment in a dentist's clinic in North Carolina",
+    "credit": "Harrison Keely / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:A_dental_chair_in_a_dentist_clinic_in_North_Carolina,_United_States.jpg"
+  }
+}
