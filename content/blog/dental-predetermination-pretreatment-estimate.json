@@ -1,0 +1,79 @@
+{
+  "title": "Dental Pre-Estimate: Check What Insurance Will Pay",
+  "description": "A dental predetermination (pre-estimate) shows what your plan may pay before treatment. How to ask for one, and how it differs from preauthorization.",
+  "eyebrow": "Dental insurance · Costs",
+  "h1": "Dental predetermination: how to find out what your insurance will pay before treatment",
+  "intro": "Before a crown, implant or other big job, you can ask your dentist to request a pre-estimate from your plan. It is one of the simplest ways to avoid a surprise bill, as long as you know what it does and does not promise. This is general information, not insurance or medical advice.",
+  "cardText": "A pre-estimate shows what your dental plan expects to pay before treatment, but it is not a guarantee.",
+  "keywords": [
+    "dental predetermination",
+    "pretreatment estimate dental",
+    "predetermination of benefits",
+    "dental preauthorization vs predetermination",
+    "how much will dental insurance pay",
+    "dental insurance estimate before treatment",
+    "dental pre-estimate",
+    "dental insurance crown estimate"
+  ],
+  "sections": [
+    {
+      "h2": "What is a predetermination?",
+      "html": "<p>A predetermination (also called a pre-estimate or pretreatment estimate) is a request your dentist sends to your insurer before treatment. The plan reviews the proposed work and tells you roughly what it would pay and what is left for you. The American Dental Association (ADA) says most DPPO and indemnity plans do not require approval in advance but offer predetermination as a voluntary service.</p>"
+    },
+    {
+      "h2": "Predetermination vs preauthorization",
+      "html": "<p>The ADA describes these as different processes, and says the terms are not interchangeable. Preauthorization is a requirement some plans, often DHMO plans, apply before certain care such as a specialist referral. Predetermination is an optional estimate. Check your plan documents or call the number on your card to find out which applies to you, and see our guide to <a href=\"/blog/how-dental-insurance-works/\">how dental insurance works</a> for the plan types.</p>"
+    },
+    {
+      "h2": "It is an estimate, not a guarantee",
+      "html": "<p>Insurers are clear on this. The ADA notes that estimated payments are not guaranteed, because they depend on you still being eligible and on your remaining benefits when treatment happens. If your coverage ends, or other claims use up your annual maximum before the date of service, the amount can change. Read our explainer on <a href=\"/blog/dental-insurance-annual-maximums-waiting-periods/\">annual maximums and waiting periods</a> to see how that happens.</p>"
+    },
+    {
+      "h2": "How to ask for one",
+      "html": "<ol><li>Get a written treatment plan with procedure codes and fees from the dentist.</li><li>Ask the office to submit a predetermination to your insurer. Some insurers say to allow a couple of weeks; check with yours.</li><li>Compare the result with the dentist's fee. If the dentist is <a href=\"/blog/in-network-vs-out-of-network-dentist/\">out of network</a>, ask how the plan calculates its allowed amount.</li><li>Keep the estimate with your records and ask about payment options before you book.</li></ol>"
+    },
+    {
+      "h2": "Questions to ask while you wait",
+      "html": "<ul><li>How much of my annual maximum is left?</li><li>Are there waiting periods or frequency limits for this procedure?</li><li>Does the estimate include lab fees and anaesthesia?</li><li>Is there a cheaper clinical option that gets the same result?</li></ul><p>You can also compare practices through our <a href=\"/free-consultations/\">free consultations guide</a>, and see the <a href=\"/insurance/\">insurance hub</a> for other plan types.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a dental predetermination required?",
+      "a": "For most DPPO and indemnity plans it is optional, according to the ADA. Some plans, such as DHMOs, may require preauthorization for certain care, so check your plan."
+    },
+    {
+      "q": "Does a pre-estimate guarantee payment?",
+      "a": "No. It is an estimate based on your eligibility and remaining benefits when it is issued. Payment can change if either changes before the treatment date."
+    },
+    {
+      "q": "Does a predetermination cost anything?",
+      "a": "Policies differ, so ask your dental office whether it charges for submitting one and check your plan's rules."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADA: Preauthorization and predetermination",
+      "url": "https://www.ada.org/resources/practice/dental-insurance/pre-authorizations"
+    },
+    {
+      "title": "ADA: Dental insurance",
+      "url": "https://www.ada.org/resources/ada-library/oral-health-topics/dental-insurance"
+    }
+  ],
+  "date": "2026-12-09",
+  "updated": "2026-12-09",
+  "slug": "blog/dental-predetermination-pretreatment-estimate",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1576091160550-2173dba999ef",
+    "alt": "Clinician using a laptop with a stethoscope on the desk",
+    "credit": "National Cancer Institute",
+    "creditUrl": "https://unsplash.com/@nci"
+  },
+  "related": [
+    "insurance",
+    "blog/how-dental-insurance-works",
+    "blog/dental-insurance-annual-maximums-waiting-periods"
+  ]
+}
