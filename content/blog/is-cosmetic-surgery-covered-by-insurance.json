@@ -1,0 +1,84 @@
+{
+  "slug": "blog/is-cosmetic-surgery-covered-by-insurance",
+  "type": "post",
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "title": "Is Cosmetic Surgery Covered by Insurance? US Rules",
+  "description": "Is cosmetic surgery covered by insurance? How plans treat cosmetic vs medically necessary care, breast reconstruction rights and how to ask for approval.",
+  "h1": "Is cosmetic surgery covered by insurance? How US plans draw the line",
+  "eyebrow": "Guide · Cosmetic surgery & insurance",
+  "intro": "Most cosmetic surgery is paid for out of pocket, but some procedures that look cosmetic are covered when they treat an injury, a medical condition or a malformed body part. Here is how insurers and Medicare draw that line, what the law says about breast reconstruction, and how to find out before you book. General information, not medical or insurance advice.",
+  "cardText": "Cosmetic surgery is usually not covered, but some procedures are when they are medically necessary. Here is how to check.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1551190822-a9333d879b1f",
+    "alt": "Two surgeons in blue scrubs performing a procedure in an operating room",
+    "credit": "JAFAR AHMED",
+    "creditUrl": "https://unsplash.com/@darksidoo"
+  },
+  "keywords": [
+    "is cosmetic surgery covered by insurance",
+    "does insurance cover cosmetic surgery",
+    "medically necessary vs cosmetic",
+    "insurance cover eyelid surgery",
+    "does insurance cover rhinoplasty",
+    "breast reconstruction insurance coverage",
+    "does medicare cover cosmetic surgery",
+    "prior authorization plastic surgery",
+    "whcra breast reconstruction"
+  ],
+  "sections": [
+    {
+      "h2": "Cosmetic vs medically necessary: the key distinction",
+      "html": "<p>Health plans pay for care they judge medically necessary. HealthCare.gov defines that as health care services or supplies needed to diagnose or treat an illness, injury, condition, disease or its symptoms, in line with generally recognized medical practice. Surgery done mainly to change your appearance usually falls outside that definition, so it is typically not covered.</p><p>The exact wording differs from plan to plan, which is why the same procedure can be covered under one policy and denied under another. Read the \"medical necessity\" and \"exclusions\" sections of your plan documents, or ask the insurer for its written policy on the procedure. Our <a href=\"/insurance/\">insurance guides</a> explain plan types and terms.</p>"
+    },
+    {
+      "h2": "What Medicare says about cosmetic surgery",
+      "html": "<p>Medicare.gov says Medicare usually doesn't cover cosmetic surgery unless you need it because of an accidental injury or to improve the function of a malformed body part, and that you pay all costs for non-covered services, including most cosmetic surgery. Medicare does cover breast reconstruction if you had a mastectomy because of breast cancer.</p><p>It also lists procedures that are sometimes, but not always, considered cosmetic: eyelid surgery, nose reshaping, botulinum toxin injections, removal of excess abdominal skin and vein closure. Medicare usually requires approval before these are done, and if approved you generally pay only your deductible and coinsurance. If you are on Medicare, see <a href=\"/blog/medicare-open-enrollment-2027/\">our Medicare enrollment guide</a> for plan basics.</p>"
+    },
+    {
+      "h2": "Breast reconstruction after a mastectomy: a legal protection",
+      "html": "<p>Under the Women's Health and Cancer Rights Act (WHCRA), if a plan covers a mastectomy and you choose reconstruction, CMS says the plan must cover all stages of reconstruction of the breast on which the mastectomy was performed, surgery and reconstruction of the other breast to produce a symmetrical appearance, and prostheses and treatment of physical complications of all stages of the mastectomy, including lymphedema.</p><p>CMS says this applies to group health plans and to individual health insurance policies, with an opt-out for non-federal governmental employers with self-funded plans. Medicare has its own breast reconstruction coverage (above). If a claim is denied, ask for the reason in writing and use the plan's appeal process.</p>"
+    },
+    {
+      "h2": "How to find out before you book",
+      "html": "<ul><li><strong>Get the procedure and diagnosis codes</strong> from the surgeon's office, since insurers decide using codes and clinical notes, not the name of the operation.</li><li><strong>Ask whether prior authorization is required</strong> and have the office submit it. Do not assume the surgeon's office will do it for you; ask.</li><li><strong>Request the answer in writing</strong> from your insurer, with the policy section it relied on.</li><li><strong>Ask about in-network status</strong> for the surgeon, the facility and the anesthesiologist. Our guide to <a href=\"/blog/in-network-vs-out-of-network-dentist/\">in-network vs out-of-network care</a> explains why it matters.</li><li><strong>Plan for non-covered costs</strong>: ask for an itemized self-pay quote covering the surgeon, facility and anesthesia.</li></ul><p>A <a href=\"/free-consultations/\">free consultation</a> is a good time to ask all of this. Use our <a href=\"/blog/free-consultation-questions/\">consultation checklist</a> and read <a href=\"/blog/how-to-choose-a-plastic-surgeon/\">how to choose a plastic surgeon</a> before committing.</p>"
+    },
+    {
+      "h2": "If your claim is denied",
+      "html": "<p>A denial is not always the end. Ask the insurer for the specific reason and the clinical criteria it used, ask your doctor for a letter of medical necessity if the procedure treats a medical problem, and use the plan's internal appeal process. Many plans also allow an external review by an independent party. Keep copies of every letter and note the dates and names of anyone you speak to.</p><p>Cosmetic work done purely for appearance will normally stay self-pay, so decide whether you could afford it in full before you go ahead.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does health insurance cover cosmetic surgery?",
+      "a": "Usually not when the aim is appearance. Plans generally pay for care that is medically necessary, such as surgery after an injury or to treat a medical condition. Check your plan's written policy for the specific procedure."
+    },
+    {
+      "q": "Does insurance cover eyelid or nose surgery?",
+      "a": "Sometimes. Medicare.gov lists eyelid surgery and nose reshaping as procedures that are sometimes, but not always, considered cosmetic and that usually need approval first. Private plans set their own rules, so ask for prior authorization and a written answer."
+    },
+    {
+      "q": "Is breast reconstruction after mastectomy covered?",
+      "a": "Yes under federal law for most group and individual plans: CMS says the Women's Health and Cancer Rights Act requires coverage of reconstruction, symmetry surgery on the other breast, prostheses and complications. Medicare also covers it after a mastectomy for breast cancer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Medicare.gov: Cosmetic surgery",
+      "url": "https://www.medicare.gov/coverage/cosmetic-surgery"
+    },
+    {
+      "title": "CMS: Women's Health and Cancer Rights Act (WHCRA) fact sheet",
+      "url": "https://www.cms.gov/CCIIO/Programs-and-Initiatives/Other-Insurance-Protections/whcra_factsheet"
+    },
+    {
+      "title": "HealthCare.gov glossary: Medically necessary",
+      "url": "https://www.healthcare.gov/glossary/medically-necessary/"
+    }
+  ],
+  "related": [
+    "cosmetic-surgery",
+    "insurance",
+    "blog/how-to-choose-a-plastic-surgeon"
+  ]
+}
